@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.1.1_FormularioStackPanel", "..\A3.1.1_FormularioStackPanel\A3.1.1_FormularioStackPanel.csproj", "{7CBF671A-A389-59C9-9224-797A879848AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.1.2_EquiposNBA", "..\A3.1.2_EquiposNBA\A3.1.2_EquiposNBA.csproj", "{88A8C69D-DB45-EC3C-B20A-C0CF1D95F1EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CBF671A-A389-59C9-9224-797A879848AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CBF671A-A389-59C9-9224-797A879848AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CBF671A-A389-59C9-9224-797A879848AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CBF671A-A389-59C9-9224-797A879848AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88A8C69D-DB45-EC3C-B20A-C0CF1D95F1EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88A8C69D-DB45-EC3C-B20A-C0CF1D95F1EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88A8C69D-DB45-EC3C-B20A-C0CF1D95F1EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88A8C69D-DB45-EC3C-B20A-C0CF1D95F1EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D539DAE4-878A-4405-A24E-C1302B84B237}
+	EndGlobalSection
+EndGlobal
