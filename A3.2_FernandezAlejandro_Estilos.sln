@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.1_FormularioStackPanel_Estilos", "A3.2.1_FormularioStackPanel_Estilos\A3.2.1_FormularioStackPanel_Estilos.csproj", "{D39065F2-DE37-5D3A-F9F1-F26B1383C27B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.2_EquiposNBA_Estilos", "A3.2.2_EquiposNBA_Estilos\A3.2.2_EquiposNBA_Estilos.csproj", "{27793423-8481-5FA7-AFB1-DC09F476F72A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.3_VisorImagenes_Estilos", "A3.2.3_VisorImagenes_Estilos\A3.2.3_VisorImagenes_Estilos.csproj", "{8AE78737-AE61-949D-852D-F5F5CC5F4255}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.4_Calculadora_Estilos", "A3.2.4_Calculadora_Estilos\A3.2.4_Calculadora_Estilos.csproj", "{A9E229B4-85BA-4156-DC29-5A39EBEBE282}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.5_Formulario_Estilos", "A3.2.5_Formulario_Estilos\A3.2.5_Formulario_Estilos.csproj", "{50175CC8-C7B3-6FEC-BD81-3C80ACC80075}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3.2.6_Calculadora_Dinamica", "A3.2.6_Calculadora_Dinamica\A3.2.6_Calculadora_Dinamica.csproj", "{65F280E7-2C2D-4200-9634-0D434A3A6BD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D39065F2-DE37-5D3A-F9F1-F26B1383C27B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D39065F2-DE37-5D3A-F9F1-F26B1383C27B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D39065F2-DE37-5D3A-F9F1-F26B1383C27B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D39065F2-DE37-5D3A-F9F1-F26B1383C27B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27793423-8481-5FA7-AFB1-DC09F476F72A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27793423-8481-5FA7-AFB1-DC09F476F72A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27793423-8481-5FA7-AFB1-DC09F476F72A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27793423-8481-5FA7-AFB1-DC09F476F72A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AE78737-AE61-949D-852D-F5F5CC5F4255}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AE78737-AE61-949D-852D-F5F5CC5F4255}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AE78737-AE61-949D-852D-F5F5CC5F4255}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AE78737-AE61-949D-852D-F5F5CC5F4255}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9E229B4-85BA-4156-DC29-5A39EBEBE282}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9E229B4-85BA-4156-DC29-5A39EBEBE282}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9E229B4-85BA-4156-DC29-5A39EBEBE282}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9E229B4-85BA-4156-DC29-5A39EBEBE282}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50175CC8-C7B3-6FEC-BD81-3C80ACC80075}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50175CC8-C7B3-6FEC-BD81-3C80ACC80075}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50175CC8-C7B3-6FEC-BD81-3C80ACC80075}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50175CC8-C7B3-6FEC-BD81-3C80ACC80075}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65F280E7-2C2D-4200-9634-0D434A3A6BD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65F280E7-2C2D-4200-9634-0D434A3A6BD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65F280E7-2C2D-4200-9634-0D434A3A6BD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65F280E7-2C2D-4200-9634-0D434A3A6BD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D539DAE4-878A-4405-A24E-C1302B84B237}
+	EndGlobalSection
+EndGlobal

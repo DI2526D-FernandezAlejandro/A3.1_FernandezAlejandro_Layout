@@ -1,0 +1,147 @@
+﻿<Window x:Class="Formulario.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Formulario de Persona" Height="700" Width="900"
+        Icon="assets/form.ico"
+        Background="#F0F4F8">
+
+    <Window.Resources>
+        <!-- Estilo para los títulos principales -->
+        <Style x:Key="TituloTextBlock" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="40"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="DarkSlateBlue"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="10"/>
+        </Style>
+
+        <!-- Estilo para los títulos de secciones (Inside Borders / GroupBoxes) -->
+        <Style x:Key="SeccionTituloTextBlock" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+
+        <!-- Estilo para Labels -->
+        <Style x:Key="CampoLabel" TargetType="Label">
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <!-- Estilo para TextBox -->
+        <Style x:Key="CampoTextBox" TargetType="TextBox">
+            <Setter Property="Width" Value="200"/>
+        </Style>
+
+        <!-- Estilo para Borders de sección -->
+        <Style x:Key="SeccionBorder" TargetType="Border">
+            <Setter Property="BorderBrush" Value="Black"/>
+            <Setter Property="BorderThickness" Value="3"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="Gray" ShadowDepth="3" Opacity="0.5"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Estilo para GroupBox -->
+        <Style x:Key="SeccionGroupBox" TargetType="GroupBox">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+
+        <!-- Estilo para CheckBox / RadioButton -->
+        <Style x:Key="OpcionesStyle" TargetType="Control">
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+
+        <!-- Estilo para botones -->
+        <Style x:Key="BotonStyle" TargetType="Button">
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Margin" Value="10"/>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel Margin="10">
+
+        <!-- Título -->
+        <TextBlock DockPanel.Dock="Top" Text="Formulario de Registro" Style="{StaticResource TituloTextBlock}"/>
+
+        <!-- Contenedor principal -->
+        <Grid Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Sección izquierda -->
+            <StackPanel Grid.Column="0" Orientation="Vertical" HorizontalAlignment="Stretch" Margin="10">
+
+                <!-- Información personal -->
+                <Border Style="{StaticResource SeccionBorder}" Background="LightYellow">
+                    <StackPanel>
+                        <TextBlock Text="Información Personal" Style="{StaticResource SeccionTituloTextBlock}"/>
+                        <StackPanel Orientation="Horizontal" Margin="0,5">
+                            <Label Content="Nombre:" Style="{StaticResource CampoLabel}" ToolTip="Introduce tu nombre"/>
+                            <TextBox Style="{StaticResource CampoTextBox}" ToolTip="Introduce tu nombre"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,5">
+                            <Label Content="Edad:" Style="{StaticResource CampoLabel}" ToolTip="Introduce tu edad"/>
+                            <TextBox Width="50" ToolTip="Introduce tu edad"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,5">
+                            <Label Content="Dirección:" Style="{StaticResource CampoLabel}" ToolTip="Introduce tu dirección"/>
+                            <TextBox Style="{StaticResource CampoTextBox}" ToolTip="Introduce tu dirección"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- Aficiones y Estado Civil -->
+                <Border Style="{StaticResource SeccionBorder}" Background="AliceBlue">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="1*"/>
+                            <ColumnDefinition Width="1*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <GroupBox Header="Aficiones" Style="{StaticResource SeccionGroupBox}">
+                            <StackPanel>
+                                <CheckBox Content="Deporte" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si practicas deporte"/>
+                                <CheckBox Content="Música" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si te gusta la música"/>
+                                <CheckBox Content="Lectura" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si te gusta leer"/>
+                                <CheckBox Content="Viajar" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si te gusta viajar"/>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Estado Civil" Style="{StaticResource SeccionGroupBox}" Grid.Column="1">
+                            <StackPanel>
+                                <RadioButton Content="Soltero/a" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si eres soltero/a"/>
+                                <RadioButton Content="Casado/a" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si eres casado/a"/>
+                                <RadioButton Content="Divorciado/a" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si eres divorciado/a"/>
+                                <RadioButton Content="Viudo/a" Style="{StaticResource OpcionesStyle}" ToolTip="Selecciona si eres viudo/a"/>
+                            </StackPanel>
+                        </GroupBox>
+                    </Grid>
+                </Border>
+
+            </StackPanel>
+
+            <!-- Imagen derecha -->
+            <Image Grid.Column="1" Source="/Assets/foto.jpg" Stretch="None" Margin="0"/>
+
+            <!-- Botones pie -->
+            <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Aceptar" Style="{StaticResource BotonStyle}" ToolTip="Guarda la información" Background="LightGreen"/>
+                <Button Content="Cancelar" Style="{StaticResource BotonStyle}" ToolTip="Cancela la operación" Background="LightCoral"/>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</Window>

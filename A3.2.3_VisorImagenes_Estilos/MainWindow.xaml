@@ -1,0 +1,74 @@
+﻿<Window x:Class="A3._2._3_VisorImagenes_Estilos.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Visor de imágenes" Height="600" Width="900"
+        Icon="/Assets/image.ico">
+
+    <Window.Resources>
+        <!-- Estilo para los títulos principales -->
+        <Style x:Key="TituloPrincipalTextBlock" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Rubik"/>
+            <Setter Property="FontSize" Value="40"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,10"/>
+        </Style>
+
+        <!-- Estilo para los subtítulos/información inferior -->
+        <Style x:Key="SubtituloTextBlock" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Rubik"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="10,0"/>
+        </Style>
+
+        <!-- Estilo para los botones del panel lateral -->
+        <Style x:Key="LateralButtonStyle" TargetType="Button">
+            <Setter Property="Margin" Value="10,5"/>
+        </Style>
+
+        <!-- Estilo para las imágenes del mosaico -->
+        <Style x:Key="MosaicoImageStyle" TargetType="Image">
+            <Setter Property="Height" Value="150"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel LastChildFill="True">
+
+        <!-- Zona superior -->
+        <StackPanel DockPanel.Dock="Top" Background="White" Margin="0,0,0,5">
+            <TextBlock Text="Visor de imágenes" Style="{StaticResource TituloPrincipalTextBlock}"/>
+        </StackPanel>
+
+        <!-- Zona inferior -->
+        <DockPanel DockPanel.Dock="Bottom" Background="LightBlue" Height="50" LastChildFill="True">
+            <TextBlock Text="Nº de imágenes: 10" Style="{StaticResource SubtituloTextBlock}" DockPanel.Dock="Left"/>
+            <TextBlock Text="Diseñado por Alejandro Fernández" Style="{StaticResource SubtituloTextBlock}" DockPanel.Dock="Right"/>
+        </DockPanel>
+
+        <!-- Panel lateral derecho -->
+        <StackPanel DockPanel.Dock="Right" Background="LightGreen" Width="150" Margin="5" VerticalAlignment="Top">
+            <Button Content="Añadir imagen" Style="{StaticResource LateralButtonStyle}" Margin="10,10,10,5"/>
+            <Button Content="Eliminar imagen" Style="{StaticResource LateralButtonStyle}"/>
+            <Button Content="Eliminar todas" Style="{StaticResource LateralButtonStyle}"/>
+            <Button Content="Rotar" Style="{StaticResource LateralButtonStyle}" Margin="10,20,10,5"/>
+            <Button Content="Recortar" Style="{StaticResource LateralButtonStyle}"/>
+        </StackPanel>
+
+        <!-- Panel central: mosaico de imágenes -->
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="5">
+            <WrapPanel x:Name="MosaicoPanel" HorizontalAlignment="Center" VerticalAlignment="Top">
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+                <Image Source="/Assets/episodioIV.jpg" Style="{StaticResource MosaicoImageStyle}"/>
+            </WrapPanel>
+        </ScrollViewer>
+
+    </DockPanel>
+</Window>

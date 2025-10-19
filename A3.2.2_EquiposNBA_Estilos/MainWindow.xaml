@@ -1,0 +1,78 @@
+﻿<Window x:Class="A3._2._2_EquiposNBA_Estilos.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Equipos NBA" Height="600" Width="1199"
+        Icon="Assets/basketball.ico">
+
+    <!-- Recursos de la ventana -->
+    <Window.Resources>
+        <!-- Estilo para los Borders de los equipos -->
+        <Style x:Key="EquipoBorderStyle" TargetType="Border">
+            <Setter Property="BorderBrush" Value="Black"/>
+            <Setter Property="BorderThickness" Value="3"/>
+            <Setter Property="CornerRadius" Value="3"/>
+            <Setter Property="Margin" Value="0,0,0,20"/>
+            <Setter Property="Padding" Value="10"/>
+        </Style>
+
+        <!-- Estilo para los TextBlocks de los nombres de los equipos -->
+        <Style x:Key="EquipoTextBlockStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="30"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+
+        <!-- Estilo para las imágenes de los jugadores -->
+        <Style x:Key="JugadorImageStyle" TargetType="Image">
+            <Setter Property="Height" Value="150"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </Window.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20" VerticalAlignment="Top" HorizontalAlignment="Stretch">
+
+            <!-- Equipo 1 -->
+            <Border Style="{StaticResource EquipoBorderStyle}">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="LightBlue" Offset="0"/>
+                        <GradientStop Color="LightYellow" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <StackPanel>
+                    <TextBlock Text="Los Ángeles Lakers" Style="{StaticResource EquipoTextBlockStyle}"/>
+                    <WrapPanel HorizontalAlignment="Center">
+                        <Image Source="/Assets/9_lakers.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/14_lakers.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/23_lakers.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/3_lakers.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/39_lakers.png" Style="{StaticResource JugadorImageStyle}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- Equipo 2 -->
+            <Border Style="{StaticResource EquipoBorderStyle}">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="LightCoral" Offset="0"/>
+                        <GradientStop Color="LightPink" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <StackPanel>
+                    <TextBlock Text="Miami Heat" Style="{StaticResource EquipoTextBlockStyle}"/>
+                    <WrapPanel HorizontalAlignment="Center">
+                        <Image Source="/Assets/7_heat.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/14_heat.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/22_heat.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/99_heat.png" Style="{StaticResource JugadorImageStyle}"/>
+                        <Image Source="/Assets/13_heat.png" Style="{StaticResource JugadorImageStyle}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
